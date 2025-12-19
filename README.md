@@ -1,2 +1,2 @@
 # demo-test
-This repo is for demo test.
+This repository is for demo test.
